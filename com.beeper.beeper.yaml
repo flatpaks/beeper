@@ -22,8 +22,8 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.448-x86_64.AppImage
-        sha256: 9559122091044e98f7ca6013e6b517dcc278b74647c1cdeb08de08ae823addbc
+        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.462-x86_64.AppImage
+        sha256: 74112295a9ab83a956efc5613cc52e9431a5dd11ac3ad229f7fc26732ae1e12e
       - type: file
         path: run.sh
     build-commands:
